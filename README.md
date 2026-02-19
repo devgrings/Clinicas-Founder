@@ -1,38 +1,83 @@
-# Clinicas-Founder
+# Dental Clinic Locator
 
-🦷 Dental Clinic Locator:
-Um software simples e eficiente para localizar clínicas odontológicas por região, coletar dados públicos e ordenar os resultados por número de avaliações (ordem decrescente).
-Ideal para prospecção B2B, análise de mercado, automações comerciais e validação de oportunidades no setor de saúde.
+## Visão Geral
 
-🚀 Funcionalidades
-📍 Busca regional por clínicas odontológicas (cidade, bairro ou coordenadas)
-🏥 Filtragem inteligente apenas de estabelecimentos odontológicos
-⭐ Ordenação automática por número de avaliações
+O **Dental Clinic Locator** é um software voltado para a localização, coleta e organização de dados públicos de clínicas odontológicas por região.  
+O projeto foi desenvolvido para atender demandas de **prospecção B2B**, **inteligência de mercado**, **automação comercial** e **validação de oportunidades** no setor odontológico.
 
-Extração de dados públicos essenciais:
-  Nome da clínica
-  Endereço
-  Avaliação média
-  Número total de avaliações
-  Telefone
-  Horários de funcionamento
-  Estrutura modular, pronta para expansão
+---
 
-Como funciona:
-  O usuário informa uma localização (ex: cidade ou coordenadas).
-  O sistema consulta uma fonte de dados pública (ex: Google Maps / Places API).
-  Os dados são filtrados, normalizados e validados.
-  Os resultados são ordenados do maior para o menor número de avaliações.
-  A lista final é retornada em formato estruturado (JSON).
+## O Problema
 
-Input:
-  Localização (obrigatório)
-  Cidade
-  Bairro
-  OU latitude/longitude
-  Raio de busca (opcional – padrão: 5km)
-  Output (exemplo):
+Empresas que atuam com vendas B2B, tecnologia, serviços ou automações para clínicas odontológicas enfrentam desafios recorrentes, como:
 
+- Dificuldade em identificar clínicas por região de forma estruturada  
+- Dependência de buscas manuais e não padronizadas  
+- Falta de critérios objetivos para priorização de leads  
+- Ausência de dados organizados para análises de mercado e automações  
+
+Esses fatores tornam o processo de prospecção lento, impreciso e pouco escalável.
+
+---
+
+## A Solução
+
+O **Dental Clinic Locator** resolve esses problemas automatizando a coleta e organização de dados públicos de clínicas odontológicas, permitindo:
+
+- Localização precisa de clínicas por cidade, bairro ou coordenadas  
+- Filtragem exclusiva de estabelecimentos odontológicos  
+- Ordenação automática por relevância, utilizando o número de avaliações  
+- Retorno dos dados em formato estruturado, pronto para uso em sistemas, automações ou análises  
+
+O resultado é um processo de prospecção e análise **mais rápido, confiável e escalável**.
+
+---
+
+## Funcionalidades
+
+- Busca regional por clínicas odontológicas  
+  - Cidade  
+  - Bairro  
+  - Latitude e longitude  
+- Filtragem inteligente por categoria  
+- Ordenação automática por número de avaliações (ordem decrescente)  
+- Extração de dados públicos essenciais:
+  - Nome da clínica  
+  - Endereço  
+  - Avaliação média  
+  - Número total de avaliações  
+  - Telefone  
+  - Horários de funcionamento  
+- Estrutura modular, preparada para expansão
+
+---
+
+## Funcionamento do Sistema
+
+1. O usuário informa uma localização (cidade, bairro ou coordenadas geográficas)  
+2. O sistema consulta uma fonte de dados pública (ex: Google Maps / Places API)  
+3. Os dados retornados passam por processos de:
+   - Filtragem  
+   - Normalização  
+   - Validação  
+4. Os resultados são ordenados do maior para o menor número de avaliações  
+5. A saída final é disponibilizada em formato estruturado (JSON)
+
+---
+
+## Entrada (Input)
+
+- Localização (obrigatória)
+  - Cidade  
+  - Bairro  
+  - Latitude e longitude  
+- Raio de busca (opcional – padrão: 5 km)
+
+---
+
+## Saída (Output – exemplo)
+
+```json
 [
   {
     "nome_clinica": "Clínica Odonto Prime",
@@ -43,35 +88,3 @@ Input:
     "horarios": "Seg-Sex 08:00–18:00"
   }
 ]
-
-Regras do sistema:
-  Nenhum dado é inventado 
-  Clínicas duplicadas são automaticamente removidas
-  Campos ausentes retornam "Não informado"
-  Apenas dados públicos são utilizados
-
-Tecnologias (sugestão):
-  Python ou Node.js
-  Google Maps / Places API (ou alternativa)
-  Requests / Axios
-  Estrutura orientada a módulos
-
-Casos de uso:
-  Prospecção comercial automatizada
-  Inteligência de mercado odontológico
-  Criação de listas qualificadas de leads
-  Base para SaaS B2B ou bots comerciais
-
-Roadmap (ideias futuras):
-  Filtro por nota mínima
-  Exportação CSV / Excel
-  Dashboard web
-  Integração com CRM
-  Automação de outreach (WhatsApp / Email)
-
-⚠️ Aviso legal:
-Este projeto utiliza apenas dados públicos e deve respeitar os termos de uso das APIs utilizadas.
-
-Contribuições:
-Pull requests são bem-vindos.
-Sugestões, melhorias e ideias são encorajadas.
