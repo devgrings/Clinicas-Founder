@@ -1,0 +1,14 @@
+{
+  "name": "clinicas-founder",
+  "version": "1.0.0",
+  "description": "Localiza e organiza dados públicos de clínicas odontológicas por região (Google Places API).",
+  "type": "module",
+  "bin": { "clinicas-founder": "bin/cli.mjs" },
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20.12" },
+  "author": "Luis Henrique Grings",
+  "private": true
+}
